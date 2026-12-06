@@ -6,6 +6,8 @@ function submit(){
 	let name = document.getElementById("username").value;
 	let password = document.getElementById("password").value;
 	alert(`Logged in as ${name}`);
+
+	let checkbox = document.getElementById("checkbox");
 	
 	if (checkbox.checked) {
 		localStorage.setItem("name", name);
