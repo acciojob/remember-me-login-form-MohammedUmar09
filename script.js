@@ -12,6 +12,7 @@ function submit(){
 	if (checkbox.checked) {
 		localStorage.setItem("name", name);
 		localStorage.setItem("password", password);
+		showLogin();
 	} else {
 	    localStorage.clear();
 	}
@@ -24,7 +25,7 @@ function getData(){
 	}
 }
 
-window.onload = function () {
+function showLogin() {
 	let userDiv = document.querySelector(".login");
 
 	if(localStorage.getItem("name") != null){
