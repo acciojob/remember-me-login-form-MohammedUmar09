@@ -21,7 +21,8 @@ function submit(){
 
 function getData(){
 	if(localStorage.getItem("name") != null){
-		alert(`Logged in as saved ${localStorage.getItem("name")}`);
+		let username = localStorage.getItem("name");
+		alert(`Logged in as ${username}`);
 	}
 }
 
@@ -34,4 +35,8 @@ function showLogin() {
 
 	let loginBtn = document.getElementById("existing");
 	loginBtn.addEventListener("click", getData);
+}
+
+window.onload = function(){
+	showLogin();
 }
