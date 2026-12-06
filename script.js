@@ -15,19 +15,20 @@ function submit(){
 	}
 }
 
-let userExistBtn = document.getElementById("checkbox");
-userExistBtn.addEventListener("click", showLogin);
 
-function showLogin(){
-	let userDiv = document.querySelector(".login");
-	userDiv.innerHTML = `<button id="existing">Login as existing user</button>`;
-	
-	let loginBtn = document.getElementById("existing");
-	loginBtn.addEventListener("click", store);
-}
-
-function store(){
+function getData(){
 	if(localStorage.getItem("name") != null){
 		alert(`Logged in as ${localStorage.getItem("name")}`);
 	}
+}
+
+window.onload = function () {
+	let userDiv = document.querySelector(".login");
+
+	if(localStorage.getItem("name") != null){
+		userDiv.innerHTML = `<button id="existing">Login as existing user</button>`;
+	}
+
+	let loginBtn = document.getElementById("existing");
+	loginBtn.addEventListener("click", getData);
 }
