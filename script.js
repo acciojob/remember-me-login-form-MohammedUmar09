@@ -18,7 +18,7 @@ function submit(){
 
 function getData(){
 	if(localStorage.getItem("name") != null){
-		alert(`Logged in as ${localStorage.getItem("name")}`);
+		alert(`Logged in as saved ${localStorage.getItem("name")}`);
 	}
 }
 
